@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi there, I'm Moamen Elsaeed Khedr 👋
 
-<!--
-**moamen-khedr/moamen-khedr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior **Software Developer (.NET)** & **IT / Database Specialist** based in **Jeddah, Saudi Arabia**, with **5+ years of KSA experience** delivering enterprise, ERP, and healthcare/HIS systems.
 
-Here are some ideas to get you started:
+- 🎓 **Education:** B.Sc. in Computers & Information (Computer Science), Zagazig University
+- 🛡️ **Accreditation:** Saudi Council of Engineers (SCE) — `#1276340`
+- 🌍 **Location:** Jeddah, Saudi Arabia (Transferable Iqama | Immediate Joining)
+- 📫 **Contact:** `moamenkhedrit@outlook.com`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Core Technical Stack
+
+- **Backend & Web (.NET):** C#, .NET Core, .NET Framework, ASP.NET, REST APIs, ZATCA E-Invoicing (Phase 1 & 2)
+- **Databases:** MS SQL Server (T-SQL, Query Tuning, Stored Procedures), Oracle Database (SQL, PL/SQL, DBMS_SCHEDULER)
+- **Systems, Servers & Ops:** Linux Administration (SSH), Apache Tomcat, Windows Server / PowerShell, Networking & VPN
+
+---
+
+### 🎯 Target Roles
+- Senior .NET Developer / Backend & Full-Stack (.NET)
+- Senior IT Specialist / Systems & Database Specialist
+- ERP / Healthcare IT (HIS) Technical Specialist
